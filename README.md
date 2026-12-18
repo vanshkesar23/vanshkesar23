@@ -1,3 +1,5 @@
+![Vansh Kesar](banner.jpg)
+
 <div align="center">
 
 # Vansh Kesar
